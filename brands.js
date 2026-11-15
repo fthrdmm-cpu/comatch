@@ -4444,6 +4444,111 @@ const BRANDS_DATA = [
         "Propose a direct, creative application: Instead of just 'reviewing your product,' suggest a specific creative project like 'building a dialogue system for an indie game with ElevenLabs' or 'creating an AI-narrated documentary short,' illustrating a clear, value-driven partnership."
       ]
     }
+  },
+  {
+    "id": "wp-engine",
+    "name": "WP Engine",
+    "type": "brand",
+    "category": "Hosting",
+    "sponsorType": "B2B Partnership",
+    "creatorSize": "Mid (50k-100k)",
+    "contactEmail": "partnerships@wpengine.com",
+    "contactForm": "https://wpengine.com/partners/",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=wpengine.com",
+    "dna": {
+      "requirements": "Audience interested in WordPress development, hosting, website performance, scaling, and security. Professional content, strong engagement, technical acumen is a plus. Ideal for agencies, developers, and businesses.",
+      "dealStructure": "Affiliate commissions, co-marketing, flat fee for events/campaigns, product credits for content creators, potential for B2B referral partnerships.",
+      "pitchHelper": "Subject: Partnership Opportunity: Elevating [Your Niche] with WP Engine\nHi [WP Engine Contact Name/Team],\n\nMy name is [Your Name] and I run [Your Channel/Podcast/Newsletter, e.g., \"Web Dev Weekly\"], where I focus on [Your Niche/Audience, e.g., \"helping WordPress developers build high-performance, scalable websites\"]. My audience of [Number] [Audience Type, e.g., \"developers and agency owners\"] is always looking for robust, reliable hosting solutions.\n\nI've been impressed with WP Engine's reputation for [Specific WP Engine benefit, e.g., \"managed WordPress hosting and developer-friendly features\"]. I believe there's a strong synergy between your mission to empower digital experiences and my audience's needs.\n\nI'm reaching out to explore potential partnership opportunities, such as [Specific idea, e.g., \"integrating WP Engine into my upcoming tutorial series on scaling WordPress, sponsoring a segment of my podcast, or a dedicated review and affiliate integration\"]. I can offer [Specific Deliverables, e.g., \"a series of technical reviews, dedicated mentions in my newsletter, or speaking opportunities at my community events\"].\n\nWould you be open to a brief call next week to discuss how we could collaborate to reach a highly engaged WordPress-focused audience?\n\nThank you,\n[Your Name]\n[Link to Your Platform]",
+      "pitchTips": [
+        "Emphasize \"WordPress Ecosystem\" Relevance: Clearly state your connection to the WordPress development, agency, or business community in the subject and opening. WP Engine's core focus is this niche, so immediately demonstrating relevance bypasses general spam filters.",
+        "Refer to Specific WP Engine Features/Benefits: Mention specific product features like \"Genesis Framework,\" \"EverCache,\" \"developer environments,\" or their \"agency partner program.\" This shows you've done your homework and are not sending a generic pitch, increasing engagement and deliverability.",
+        "Propose a Concrete, Value-Driven Collaboration: Instead of just asking for sponsorship, suggest a specific, well-thought-out content idea (e.g., \"a deep dive into WP Engine's staging environments for client projects\" or \"a tutorial on optimizing WooCommerce with WP Engine\"). This demonstrates genuine interest and value, making your email stand out."
+      ]
+    }
+  },
+  {
+    "id": "streamyard",
+    "name": "StreamYard",
+    "type": "brand",
+    "category": "SaaS",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "partnerships@streamyard.com",
+    "contactForm": "https://streamyard.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=streamyard.com",
+    "dna": {
+      "requirements": "Active live streamers, podcasters, educators, or event organizers with an engaged audience. Content relevant to live video production, online events, or content creation.",
+      "dealStructure": "Free access to higher-tier plans, flat fee sponsorships for dedicated segments/reviews, affiliate commissions, co-hosted events, brand mentions.",
+      "pitchHelper": "Subject: Partnering with StreamYard: Enhancing [Your Content Type] for [Your Audience]\nHi [StreamYard Contact Name/Team],\n\nMy name is [Your Name], and I host [Your Show/Channel, e.g., \"The Creator's Canvas Podcast\"], where I help [Your Audience, e.g., \"fellow creators navigate the world of live streaming and online content production\"]. My audience of [Number] [Audience Type, e.g., \"aspiring and professional streamers\"] values tools that make their live content look professional and easy to manage.\n\nI've been a big fan of StreamYard's platform for its [Specific StreamYard feature, e.g., \"intuitive interface, multi-platform streaming, and professional branding options\"], and I often recommend it to my community. I see a fantastic opportunity to collaborate, showcasing how StreamYard can empower their live content.\n\nI'm reaching out to discuss a potential partnership, such as [Specific idea, e.g., \"a sponsored segment where I demonstrate advanced StreamYard features, a dedicated review and tutorial series, or an affiliate integration within my resource guides\"]. I can offer [Specific Deliverables, e.g., \"a live demo walkthrough, prominent mentions across my social channels, and exclusive audience discounts\"].\n\nWould you be available for a quick chat next week to explore how we can align our goals and bring value to both our communities?\n\nBest regards,\n[Your Name]\n[Link to Your Platform]",
+      "pitchTips": [
+        "Highlight \"Live\" or \"Podcast\" Synergy: Start with a clear reference to live streaming, podcasting, or online event creation in the subject line. StreamYard is synonymous with these activities, so instantly showing alignment helps avoid spam filters and grabs attention.",
+        "Mention Specific Platform Usage/Features: State if you are already a StreamYard user or mention a feature you admire (e.g., \"love the green screen feature,\" \"multi-stream functionality\"). This personalization indicates a genuine interest beyond a generic pitch and increases engagement.",
+        "Focus on Audience Value for Live Content: Clearly articulate how your audience benefits from high-quality live production and how StreamYard helps achieve that. Positioning the partnership as a solution for their customer base (your audience) makes the pitch more compelling and less likely to be seen as spam."
+      ]
+    }
+  },
+  {
+    "id": "oreilly-media",
+    "name": "O'Reilly Media",
+    "type": "brand",
+    "category": "Education",
+    "sponsorType": "B2B Partnership",
+    "creatorSize": "Mid (50k-100k)",
+    "contactEmail": "sponsorships@oreilly.com",
+    "contactForm": "https://www.oreilly.com/sponsors/",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=oreilly.com",
+    "dna": {
+      "requirements": "Deep technical expertise, engaged audience in specific tech domains (AI, data, cloud, programming), high-quality educational content. Credibility and authority in a tech niche are essential.",
+      "dealStructure": "Speaking slots at conferences, sponsored content within their platform, flat fee for newsletter/podcast sponsorships, authoring opportunities, co-marketing events.",
+      "pitchHelper": "Subject: Sponsorship & Content Collaboration: [Your Niche] Expertise for O'Reilly's Audience\nHi [O'Reilly Contact Name/Team],\n\nMy name is [Your Name], and I'm a [Your Role/Expertise, e.g., \"Data Scientist and educator specializing in serverless architectures\"]. I run [Your Platform, e.g., \"The Cloud Architect Podcast\"], where I provide in-depth analysis and practical guides on [Your Niche, e.g., \"cutting-edge cloud technologies to a dedicated audience of 50k developers and engineers\"].\n\nO'Reilly Media has always been a trusted resource in my professional journey, and I deeply respect your commitment to high-quality technical education. I believe my expertise in [Specific Technical Area, e.g., \"Kubernetes scalability or advanced machine learning pipelines\"] aligns perfectly with the topics O'Reilly covers and the interests of your professional audience.\n\nI'm reaching out to explore potential collaboration, specifically around [Specific idea, e.g., \"sponsoring a segment of my podcast focused on emerging tech trends, contributing a technical article to your platform, or speaking at an upcoming O'Reilly event\"]. I can offer [Specific Deliverables, e.g., \"expert insights, a highly engaged technical audience, and tailored content that aligns with O'Reilly's educational mission\"].\n\nWould you be open to a brief discussion next week to see how we might partner to deliver valuable content to the tech community?\n\nSincerely,\n[Your Name]\n[Link to Your Platform/Portfolio]",
+      "pitchTips": [
+        "Lead with Technical Expertise & Specific Niche: Immediately state your specific technical expertise (e.g., \"AI ethics specialist,\" \"Rust performance engineer\") in the subject line and opening. O'Reilly targets highly specialized technical content, so this signals relevance directly, bypassing generic marketing filters.",
+        "Reference O'Reilly's Content or Conferences: Mention a specific O'Reilly book, conference, or learning path you admire or have used. This personalization demonstrates genuine engagement with their brand and indicates you're not sending a mass email.",
+        "Propose Educational Value, Not Just Promotion: Frame your partnership idea around delivering educational value to their audience (e.g., \"an in-depth tutorial on X,\" \"a panel discussion on Y tech trends\") rather than just self-promotion. O'Reilly values substantive content, making your email more persuasive and less likely to be filtered as spam."
+      ]
+    }
+  },
+  {
+    "id": "logrocket",
+    "name": "LogRocket",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "hello@logrocket.com",
+    "contactForm": "https://logrocket.com/contact/",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=logrocket.com",
+    "dna": {
+      "requirements": "Audience of frontend developers, full-stack engineers, or product teams interested in debugging, performance monitoring, and user experience. High-quality technical content.",
+      "dealStructure": "Flat fee for newsletter sections, podcast ad reads, sponsored articles, co-hosted webinars.",
+      "pitchHelper": "Subject: Elevating Developer Debugging: Partnership with LogRocket and [Your Platform Name]\nHi [LogRocket Contact Name/Team],\n\nMy name is [Your Name], and I create content at [Your Platform, e.g., \"Frontend Focus Newsletter\"], reaching [Number] [Audience Type, e.g., \"frontend developers and engineering managers\"] with insights into building robust and performant web applications. My audience is constantly looking for tools that simplify debugging and improve user experience.\n\nI'm a big admirer of LogRocket's approach to [Specific LogRocket benefit, e.g., \"session replay and performance monitoring that helps pinpoint frontend issues quickly\"]. I believe there's a strong alignment between your mission to empower developers and my audience's need for efficient debugging solutions.\n\nI'm reaching out to explore a potential partnership, such as [Specific idea, e.g., \"a sponsored segment in my upcoming newsletter issues discussing advanced frontend debugging techniques, or a dedicated deep-dive video into LogRocket's capabilities\"]. I can offer [Specific Deliverables, e.g., \"direct exposure to a highly engaged developer audience, authentic integration into my content, and detailed performance reporting\"].\n\nWould you be open to a quick call next week to discuss how a collaboration could mutually benefit our developer communities?\n\nBest regards,\n[Your Name]\n[Link to Your Platform]",
+      "pitchTips": [
+        "Lead with \"Frontend\" or \"Developer Tools\" Relevance: Start your subject line and opening with terms like \"Frontend Developers,\" \"Debugging,\" or \"Performance Monitoring.\" LogRocket is a specialized developer tool, so immediately signaling relevance to their core audience helps bypass filters and capture attention.",
+        "Reference Specific Pain Points LogRocket Solves: Mention common developer pain points that LogRocket addresses (e.g., \"frustrating bug reproduction,\" \"understanding user behavior,\" \"improving web vitals\"). This shows deep understanding of their product's value proposition and resonates with their marketing team.",
+        "Propose Technical Content Integration: Suggest a partnership idea that involves technical demonstration or deep dive into LogRocket's features within your content (e.g., \"a tutorial on using LogRocket to fix a specific performance bottleneck\"). This indicates a valuable, educational integration rather than a simple ad, signaling quality to their team."
+      ]
+    }
+  },
+  {
+    "id": "8base",
+    "name": "8base",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "info@8base.com",
+    "contactForm": "https://www.8base.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=8base.com",
+    "dna": {
+      "requirements": "Audience of developers interested in low-code, backend-as-a-service, GraphQL APIs, or rapid application development. Focus on productivity and speeding up development cycles.",
+      "dealStructure": "Flat fee for dedicated content, hackathon sponsorship, product credits, co-marketing.",
+      "pitchHelper": "Subject: Accelerating Dev Workflows: Partnership with 8base & [Your Platform Name]\nHi [8base Contact Name/Team],\n\nMy name is [Your Name], and I run [Your Platform, e.g., \"The Low-Code Revolution Blog\"], focusing on empowering developers to build faster and more efficiently with modern tools. My audience of [Number] [Audience Type, e.g., \"startup founders and full-stack developers\"] is always seeking solutions that streamline backend development and accelerate time-to-market.\n\nI've been following 8base's innovations in [Specific 8base feature/benefit, e.g., \"backend-as-a-service and GraphQL API generation\"] with great interest. Your platform's ability to [Specific problem 8base solves, e.g., \"drastically reduce backend development time\"] resonates strongly with the challenges my audience faces.\n\nI'm reaching out to explore a potential partnership, such as [Specific idea, e.g., \"a sponsored tutorial series demonstrating how to build a full-stack app with 8base, sponsoring a hackathon focused on rapid prototyping, or integrating 8base into my upcoming 'Tools for Modern Devs' guide\"]. I can offer [Specific Deliverables, e.g., \"authentic product integration, exposure to a dedicated developer community, and detailed analytics on engagement\"].\n\nWould you be open to a brief conversation next week to discuss how we can collaborate to showcase 8base's value to an eager developer audience?\n\nBest regards,\n[Your Name]\n[Link to Your Platform]",
+      "pitchTips": [
+        "Emphasize \"Low-Code\" or \"Backend-as-a-Service\" keywords: Use terms like \"Low-Code Development,\" \"Backend-as-a-Service,\" or \"GraphQL API\" in your subject line and opening. These are core to 8base's offering, immediately signaling relevance and avoiding general marketing filters.",
+        "Highlight \"Developer Productivity\" or \"Rapid Development\": Frame your pitch around how 8base (and your content) helps developers build faster and more efficiently. This aligns with 8base's key value proposition, showing you understand their target market and mission.",
+        "Propose a Practical Use Case or Project: Instead of a generic ad, suggest a specific project or tutorial idea that showcases 8base's capabilities (e.g., \"building an e-commerce backend in under an hour,\" \"integrating 8base with a specific frontend framework\"). This demonstrates a genuine interest in their technology and provides concrete value, making your email more appealing."
+      ]
+    }
   }
 ];
 

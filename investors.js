@@ -2264,6 +2264,116 @@ const INVESTORS_DATA = [
         "**Strategic Fit:** Emphasize how your company's long-term vision and sector align with Inventure's portfolio and areas of expertise (Deep Tech, specific SaaS verticals). Highlight any unique partnerships or market access you bring."
       ]
     }
+  },
+  {
+    "id": "icebreaker-vc",
+    "name": "Icebreaker.vc",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Pre-Seed / Seed",
+    "sectors": "B2B SaaS, Deep Tech, AI",
+    "ticketSize": "€150,000 - €1,000,000",
+    "contactEmail": "hello@icebreaker.vc",
+    "contactForm": "https://docs.google.com/forms/d/e/1FAIpQLScXg-Rj4w-tqK9XFf2hV3f9O-2p5x5M-Z4c-U2x7f9G-7aA/viewform",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=icebreaker.vc",
+    "dna": {
+      "requirements": "Strong team, large market opportunity, ambitious vision, B2B, scalable tech, founders building globally ambitious companies from the Nordics/Baltics.",
+      "dealStructure": "Standard convertible note, SAFE, or priced round. First institutional capital.",
+      "pitchHelper": "Subject: [Company Name] | AI-Powered [Solution] for [Target Industry] - Seeking Pre-Seed\n\nDear Icebreaker.vc Team,\n\nI'm writing to introduce [Company Name], an innovative [AI/SaaS/Deep Tech] startup [briefly describe what you do, e.g., 'building a predictive analytics platform for industrial IoT']. We are addressing [pain point/market gap] for [target customers] by [unique approach/technology].\n\nOur team, [mention key founders and relevant experience briefly], has developed [MVP/beta] that has achieved [key metric/traction, e.g., 'secured X pilot customers' or 'generated Y revenue in Z months']. We are targeting a [market size] opportunity within [specific sector/geography].\n\nWe are currently raising a Pre-Seed round of [Amount] to [use of funds, e.g., 'accelerate product development and expand our customer base']. We believe our vision aligns with Icebreaker.vc's focus on ambitious B2B SaaS and deep tech ventures in the Nordics/Baltics.\n\nWe have attached our pitch deck for your review and would be grateful for the opportunity to discuss how [Company Name] can become a leading player in this space.\n\nBest regards,\n[Your Name]\n[Your Title]\n[Your Company Website]",
+      "pitchTips": [
+        "Personalize Nordic/Baltic Angle: Reference their focus on the Nordics/Baltics. Show you understand their geographical sweet spot, even if your company is not directly located there but targets that market or has connections.",
+        "Focus on Team & Problem: Icebreaker.vc heavily emphasizes the founder team and solving big problems. In your subject line and opening, highlight the unique experience of your team and the significant problem you are tackling with your solution.",
+        "Concise Traction & Vision: Get straight to your most impressive traction (even if early) and clearly articulate your global ambition and why it's a 'big idea' fitting their deep tech/AI-first thesis. Avoid jargon where possible."
+      ]
+    }
+  },
+  {
+    "id": "outward-vc",
+    "name": "Outward VC",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Seed",
+    "sectors": "Fintech, Enterprise SaaS, Deep Tech",
+    "ticketSize": "$500,000 - $2,000,000 (for Seed)",
+    "contactEmail": "info@outwardvc.com",
+    "contactForm": "https://www.outwardvc.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=outwardvc.com",
+    "dna": {
+      "requirements": "Strong founders, scalable and defensible technology, large market, clear vision for disruption in Fintech, Enterprise SaaS, or Deep Tech. Solving critical problems with innovative tech.",
+      "dealStructure": "Standard VC equity investment in Seed rounds. Aligned with typical market terms for early-stage equity.",
+      "pitchHelper": "Subject: Seed Round: [Company Name] - Revolutionizing [Fintech/Enterprise SaaS/Deep Tech Area] with [Unique Tech]\n\nDear Outward VC Team,\n\nI am writing to introduce [Company Name], a [Fintech/Enterprise SaaS/Deep Tech] startup poised to disrupt [specific industry/process] through our innovative [briefly describe solution/technology]. We are solving [major pain point] for [target customers], enabling them to [key benefit].\n\nOur platform, [Product Name], differentiates itself by [unique selling proposition or technology advantage]. We have a strong team with [relevant experience of founders] and have already achieved [key traction, e.g., 'closed X pre-orders,' 'onboarded Y beta users,' 'demonstrated Z technical breakthrough'].\n\nWe are currently raising a Seed round of [Amount] to [use of funds, e.g., 'scale our engineering team and expand our product features']. Given Outward VC's deep expertise and focus on early-stage Fintech, Enterprise SaaS, and Deep Tech ventures, we believe there is a strong alignment.\n\nWe have attached our deck for your review and would appreciate the opportunity to share more about our vision for [Company Name].\n\nBest regards,\n[Your Name]\n[Your Title]\n[Your Company Website]",
+      "pitchTips": [
+        "Highlight Sector Fit Early: Outward VC has very specific sector focuses (Fintech, Enterprise SaaS, Deep Tech). Clearly state your sector and how you fit into it in the subject line and the first sentence of the email to immediately grab their attention.",
+        "Focus on Defensibility: Emphasize what makes your technology or business model defensible and unique. Outward seeks 'disruptive and defensible technology.' Articulate this early.",
+        "Show 'Why Now' for UK/European Market: If applicable, mention any relevance to the UK or broader European market trends or specific regulatory changes that make your solution timely and impactful in their target geographies."
+      ]
+    }
+  },
+  {
+    "id": "seedrs",
+    "name": "Seedrs",
+    "type": "investor",
+    "investorType": "Angel Network",
+    "targetStage": "Pre-Seed / Seed",
+    "sectors": "SaaS, Fintech, Deep Tech, AI (broad tech focus)",
+    "ticketSize": "£50,000 - £500,000 (for direct fund investment)",
+    "contactEmail": "support@seedrs.com",
+    "contactForm": "https://www.seedrs.com/raise/register",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=seedrs.com",
+    "dna": {
+      "requirements": "Strong team, clear business plan, scalable model, defensible proposition, often seeking SEIS/EIS eligibility for UK investors. Companies with traction and a compelling story for a broad investor base.",
+      "dealStructure": "Typically equity. For their funds, standard equity terms. For crowdfunding, often a nominee structure with standardized terms.",
+      "pitchHelper": "Subject: Seed Funding: [Company Name] - [Brief Value Prop] for [Target Market]\n\nDear Seedrs Team,\n\nI am reaching out to introduce [Company Name], a [SaaS/AI/Fintech] startup that is [briefly describe solution and what it achieves]. We are addressing [problem] for [target customers] with our innovative [product/service].\n\nOur platform/solution, [Product Name], has demonstrated [key traction, e.g., 'X users acquired,' 'Y revenue generated,' 'successfully completed Z pilots']. We have a passionate and experienced team [mention key founders and relevant experience].\n\nWe are seeking to raise a Seed round of [Amount] to [use of funds, e.g., 'expand our marketing efforts and develop new features']. We believe our scalable business model and market opportunity make us an excellent candidate for Seedrs' community and fund, especially given our [SEIS/EIS eligibility if applicable].\n\nWe have attached our investor deck and would welcome the opportunity to discuss how we can become a successful raise on Seedrs and secure early-stage capital.\n\nBest regards,\n[Your Name]\n[Your Title]\n[Your Company Website]",
+      "pitchTips": [
+        "Highlight Community Appeal: Seedrs thrives on community. In your pitch, explicitly mention why your business will appeal to a broad base of investors, perhaps highlighting clear market need or an engaging brand story.",
+        "SEIS/EIS Eligibility: If you are a UK company and SEIS/EIS eligible, make this *very* clear in the subject or first paragraph. This is a significant draw for their investor base and fund.",
+        "Focus on Traction for Scalability: Seedrs supports companies ready to scale. Clearly articulate any early traction, even if small, and how your business model is built for rapid growth to show investment readiness."
+      ]
+    }
+  },
+  {
+    "id": "first-cheque",
+    "name": "First Cheque",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Pre-Seed / Seed",
+    "sectors": "B2B SaaS, Fintech, Deep Tech, AI (broad tech focus)",
+    "ticketSize": "$100,000 - $500,000",
+    "contactEmail": "contact@firstcheque.vc",
+    "contactForm": "https://forms.gle/x7i6zH4yXp95uK1T7",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=firstcheque.vc",
+    "dna": {
+      "requirements": "Strong founders, unique insights into a large market, early product/idea, high growth potential. Focus on conviction in the team, often founders building from India with global ambitions.",
+      "dealStructure": "Often invest via SAFE or convertible notes. Typical early-stage equity terms.",
+      "pitchHelper": "Subject: First Cheque for [Company Name] | Pre-Seed [SaaS/AI] for [Market]\n\nDear First Cheque Team,\n\nI am writing to introduce [Company Name], an early-stage [SaaS/AI/Deep Tech] startup solving [specific problem] for [target customers] with our innovative [solution]. Our vision is to [describe ambitious goal or impact].\n\nOur team, led by [mention key founders and brief relevant background], is uniquely positioned to tackle this challenge due to [unique insight/experience]. We are currently at [stage, e.g., 'MVP development,' 'initial user traction,' 'validated problem'].\n\nWe are seeking Pre-Seed funding of [Amount] to [use of funds, e.g., 'build out our core product and acquire initial users']. Given First Cheque's focus on conviction in early-stage founders and B2B SaaS/Deep Tech, we believe there is a strong synergy. We are particularly excited about [mention something specific from their portfolio or thesis].\n\nOur pitch deck is attached for your review. We would be grateful for the chance to discuss how [Company Name] can become a significant player in the [market] space.\n\nBest regards,\n[Your Name]\n[Your Title]\n[Your Company Website]",
+      "pitchTips": [
+        "Emphasize Founder-Market Fit & Conviction: First Cheque places a high value on founders and their unique insights. Clearly articulate *why you* are the right team to build this, and demonstrate your deep understanding of the problem and market.",
+        "Be Direct About 'First Cheque' Stage: Frame your pitch explicitly as suitable for a 'first cheque' investor. Highlight your early stage and how their capital would be foundational for your next steps.",
+        "Show Global Ambition: Even if based in India, demonstrate how your solution has global potential or can scale beyond local markets, aligning with their aspiration for companies with large market opportunities."
+      ]
+    }
+  },
+  {
+    "id": "new-forge-ventures",
+    "name": "New Forge Ventures",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Pre-Seed / Seed",
+    "sectors": "Fintech, SaaS, Deep Tech, AI, Developer Tools",
+    "ticketSize": "£100,000 - £500,000 (initial cheques)",
+    "contactEmail": "hello@newforge.vc",
+    "contactForm": "https://tally.so/r/wz6Z1Y",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=newforge.vc",
+    "dna": {
+      "requirements": "Strong technical founders solving critical problems for enterprises, unique product vision, early traction (MVP or pilot), focus on building defensible technology. Clarity of thought and deep market insight.",
+      "dealStructure": "Standard early-stage equity investment. Aligned with typical market terms for Seed rounds.",
+      "pitchHelper": "Subject: Pre-Seed: [Company Name] - Next-Gen [SaaS/Deep Tech] for [Enterprise Problem]\n\nDear New Forge Ventures Team,\n\nI am writing to introduce [Company Name], a [SaaS/Deep Tech/Fintech] startup building [briefly describe your next-gen enterprise solution] for [target enterprise customers]. We are tackling [critical enterprise pain point] by [unique approach/technology].\n\nOur team, comprising [key founders and technical expertise], has developed [MVP/product] which has demonstrated [early traction, e.g., 'validated interest from X enterprises,' 'achieved Y performance metrics in testing']. We believe our solution offers a clear competitive advantage in the [specific market] space.\n\nWe are currently raising a Pre-Seed round of [Amount] to [use of funds, e.g., 'accelerate product development and secure initial enterprise pilots']. New Forge's focus on next-gen enterprise software, fintech, and deep tech aligns perfectly with our vision and technical approach.\n\nOur pitch deck is attached for your consideration. We would be eager to discuss how [Company Name] is poised to redefine [industry process].\n\nBest regards,\n[Your Name]\n[Your Title]\n[Your Company Website]",
+      "pitchTips": [
+        "Emphasize 'Next-Gen Enterprise': Clearly position your solution as 'next-gen' enterprise software or a deep tech solution for businesses. Use these keywords to signal immediate relevance to their core investment thesis.",
+        "Focus on Technical Defensibility: Given their deep tech/developer tools focus, highlight the unique technology or intellectual property underpinning your solution and how it creates a defensible moat.",
+        "Quantify Enterprise Impact: If possible, quantify the impact your solution has on enterprises (e.g., 'reduces operational costs by X%,' 'improves efficiency by Y%'). This speaks directly to their enterprise focus."
+      ]
+    }
   }
 ];
 
