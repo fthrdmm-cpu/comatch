@@ -2374,6 +2374,116 @@ const INVESTORS_DATA = [
         "Quantify Enterprise Impact: If possible, quantify the impact your solution has on enterprises (e.g., 'reduces operational costs by X%,' 'improves efficiency by Y%'). This speaks directly to their enterprise focus."
       ]
     }
+  },
+  {
+    "id": "breega",
+    "name": "Breega",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Pre-Seed / Seed",
+    "sectors": "SaaS, AI, Deep Tech, Fintech, Health, Web3",
+    "ticketSize": "€100,000 - €2,000,000",
+    "contactEmail": "hello@breega.com",
+    "contactForm": "https://www.breega.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=breega.com",
+    "dna": {
+      "requirements": "Ambitious founders, B2B SaaS preferred, strong MVP/early traction, global potential, tech-driven solution, clear market need, based in Europe/UK.",
+      "dealStructure": "Standard equity investment, typical Seed/Pre-Seed terms, convertible notes or priced rounds depending on stage.",
+      "pitchHelper": "Subject: [Pre-Seed/Seed] [Your Company Name] - Revolutionizing [Your Niche] with AI/SaaS for [Target Market]\n\nDear Breega Team,\n\nMy name is [Your Name] and I'm the CEO/Founder of [Your Company Name], a [briefly describe your company, e.g., AI-powered SaaS platform] designed to [solve a specific problem] for [target audience/industry].\n\nWe've developed [mention core product/tech] which helps [target customer] achieve [key benefit/metric, e.g., \"reduce operational operational costs by 30%\" or \"increase efficiency by X%\"]. Our early traction includes [mention key metrics like MRR, active users, growth rate, pilot programs, or key customers].\n\nWe are currently raising a [Pre-Seed/Seed] round of [amount] to [briefly state use of funds, e.g., expand our product features, scale our sales team, enter new markets]. We believe our vision aligns with Breega's focus on innovative European tech startups with global ambitions, particularly in the SaaS/AI space.\n\nYou can find our deck here: [Link to Deck]\nAnd our product demo/website here: [Link to Demo/Website]\n\nWe would be thrilled to discuss how [Your Company Name] can become a leading player in the [Your Niche] market. Are you available for a brief call next week?\n\nThank you for your time and consideration.\n\nBest regards,\n[Your Name]\n[Your Title]\n[Your Phone Number]\n[Your LinkedIn Profile]",
+      "pitchTips": [
+        "Personalize the Intro: Mention a specific Breega portfolio company or investment thesis that resonates with your startup to show you've done your homework.",
+        "Concise & Data-Driven: Keep the email brief, focusing on key metrics (traction, revenue, growth) and the problem you solve. Avoid jargon where possible.",
+        "Clear Call to Action: Directly request a brief introductory call, providing available times to streamline scheduling."
+      ]
+    }
+  },
+  {
+    "id": "cube-ventures",
+    "name": "Cube Ventures",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Seed",
+    "sectors": "Deep Tech, AI, Industrial Tech, Climate Tech, Biotech, IoT, New Materials",
+    "ticketSize": "€200,000 - €1,000,000",
+    "contactEmail": "hello@cube.ventures",
+    "contactForm": "https://cube.ventures/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=cube.ventures",
+    "dna": {
+      "requirements": "Focus on Deep Tech with strong IP, significant market potential in industrial/enterprise sectors, experienced and technical founding team, defensible technology.",
+      "dealStructure": "Equity investment, typically structured as a Seed round, convertible notes for earlier stages.",
+      "pitchHelper": "Subject: [Seed] [Your Company Name] - Deep Tech AI Solution for [Specific Industrial Problem]\n\nDear Cube Ventures Team,\n\nMy name is [Your Name] and I am the Co-founder & CEO of [Your Company Name], a deep tech startup developing [briefly describe your deep tech solution, e.g., an AI-powered predictive maintenance system] for the [specific industrial sector, e.g., manufacturing sector].\n\nOur core technology, [mention key innovation, e.g., a novel machine learning algorithm/sensor fusion], addresses [specific critical problem, e.g., \"unplanned downtime in industrial machinery\"], offering [quantifiable benefit, e.g., \"up to 40% reduction in equipment failures\"]. We have [mention early milestones, e.g., \"completed successful pilot programs with 3 industrial clients\" or \"secured initial IP with X patents pending\"].\n\nWe are seeking to close our Seed round of €[Amount] to [state use of funds, e.g., further develop our core algorithms, expand our engineering team, and enter key European markets]. Given Cube Ventures' strong focus on industrial deep tech and AI, we believe our vision aligns perfectly with your investment thesis.\n\nOur investor deck is available here: [Link to Deck]\nAnd a technical overview: [Link to Whitepaper/More Info]\n\nWe would appreciate the opportunity to discuss our technology and market potential further. Would you be available for a short introductory call next week?\n\nThank you for your time.\n\nSincerely,\n[Your Name]\n[Your Title]\n[Your Phone Number]\n[Your LinkedIn Profile]",
+      "pitchTips": [
+        "Highlight Deep Tech & IP: Clearly articulate the unique, defensible technology and any intellectual property (patents, trade secrets) you possess.",
+        "Focus on Industrial Impact: Demonstrate a clear understanding of the industrial problem you're solving and how your solution creates significant value for enterprise clients.",
+        "Team's Technical Credibility: Emphasize the technical expertise and background of your founding team, which is crucial for deep tech investors."
+      ]
+    }
+  },
+  {
+    "id": "btov-partners",
+    "name": "Btov Partners",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Seed",
+    "sectors": "B2B SaaS, AI, Deep Tech, Fintech, Industrial Tech, Climate Tech",
+    "ticketSize": "€500,000 - €2,000,000",
+    "contactEmail": "info@btov.vc",
+    "contactForm": "https://btov.vc/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=btov.vc",
+    "dna": {
+      "requirements": "B2B focus, scalable business model, strong founding team, defensible technology, large market opportunity, early traction (MVP, pilot customers, or initial revenue).",
+      "dealStructure": "Equity investment, typically a priced Seed round or convertible security.",
+      "pitchHelper": "Subject: [Seed Round] [Your Company Name] - B2B SaaS for [Industry] with [Key Differentiator]\n\nDear Btov Partners Team,\n\nMy name is [Your Name] and I'm the CEO/Founder of [Your Company Name], a B2B SaaS company that [briefly explain what you do, e.g., \"optimizes supply chain logistics with AI-driven insights\"]. We empower [target businesses] to [achieve specific benefits, e.g., \"reduce operational inefficiencies by 25% and save X amount annually\"].\n\nOur platform leverages [mention core tech, e.g., machine learning and proprietary algorithms] to provide [unique value proposition]. In [X months/years] since launch, we've achieved [key metrics like €X MRR, X paying customers, X% monthly growth] and are on track to [future milestone].\n\nWe are currently raising a Seed round of €[Amount] to [state use of funds, e.g., accelerate product development, expand our sales and marketing efforts across Europe]. Given Btov's deep expertise in B2B SaaS and industrial tech, we believe [Your Company Name] is a strong fit for your portfolio.\n\nOur investor deck can be reviewed here: [Link to Deck]\nAnd a brief product overview: [Link to Demo/Website]\n\nWe'd be grateful for the opportunity to present our vision and discuss how we align with your investment thesis. Would you be open to a short introductory call?\n\nBest regards,\n[Your Name]\n[Your Title]\n[Your Phone Number]\n[Your LinkedIn Profile]",
+      "pitchTips": [
+        "B2B & Scalability: Clearly articulate your B2B value proposition and how your business model is designed for rapid, scalable growth.",
+        "Specific Partner Fit: If possible, identify a specific partner at Btov whose investment thesis or portfolio aligns directly with your company and address them directly.",
+        "Quantitative Proof Points: Include specific, verifiable metrics (MRR, customer numbers, growth rates, cost savings) to demonstrate traction and market validation."
+      ]
+    }
+  },
+  {
+    "id": "future-industry-ventures",
+    "name": "Future Industry Ventures",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Seed / Early Stage",
+    "sectors": "Deep Tech, Industrial Tech, AI, Robotics, IoT, Advanced Manufacturing, New Materials",
+    "ticketSize": "€500,000 - €2,000,000",
+    "contactEmail": "info@futureindustryventures.com",
+    "contactForm": "https://futureindustryventures.com/contact/",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=futureindustryventures.com",
+    "dna": {
+      "requirements": "Strong focus on industrial deep tech, robust IP, experienced team with technical and industry expertise, clear path to industrial application and commercialization, large market opportunity in traditional industries.",
+      "dealStructure": "Equity investment, usually a Seed or early Series A round.",
+      "pitchHelper": "Subject: [Seed Round] [Your Company Name] - Deep Tech for Industrial Automation with [Key Innovation]\n\nDear Future Industry Ventures Team,\n\nMy name is [Your Name], Co-founder & CEO of [Your Company Name], a deep tech startup innovating [specific industrial area, e.g., \"next-generation robotics for smart factories\"]. Our solution, [product/tech name], aims to [solve a critical industrial problem, e.g., \"automate complex assembly tasks with unprecedented precision and adaptability\"].\n\nOur proprietary [mention core technology, e.g., \"AI-driven vision system and collaborative robotic arms\"] offers [key benefits, e.g., \"a significant leap in efficiency and flexibility for manufacturers, reducing labor costs by X% and increasing throughput by Y%\"]. We have successfully [mention early milestones, e.g., \"developed a working prototype,\" \"secured initial pilot agreements with industrial leaders,\" or \"filed key patents\"].\n\nWe are raising a Seed round of €[Amount] to [state use of funds, e.g., scale our prototype to a market-ready product, expand our engineering team, and establish pilot installations]. We are particularly drawn to Future Industry Ventures' expertise in industrial deep tech and believe our vision aligns with your focus on transforming traditional industries.\n\nOur detailed investor presentation can be found here: [Link to Deck]\nA technical whitepaper/overview is available at: [Link to Whitepaper/More Info]\n\nWe would be eager to discuss how our technology can contribute to the future of industry. Could we schedule a brief introductory call at your convenience?\n\nSincerely,\n[Your Name]\n[Your Title]\n[Your Phone Number]\n[Your LinkedIn Profile]",
+      "pitchTips": [
+        "Industrial Relevance: Clearly link your deep tech solution to specific pain points and opportunities within traditional industrial sectors.",
+        "Technology & IP: Emphasize the unique technological advancements and any intellectual property that creates a defensible moat.",
+        "Roadmap to Commercialization: Outline a clear and realistic path from your current technical stage to market entry and scalable commercial success in industry."
+      ]
+    }
+  },
+  {
+    "id": "entree-capital",
+    "name": "Entrée Capital",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Pre-Seed / Seed",
+    "sectors": "SaaS, AI, Deep Tech, Fintech, Marketplaces, Consumer",
+    "ticketSize": "$500,000 - $2,000,000",
+    "contactEmail": "info@entreecap.com",
+    "contactForm": "https://www.entreecap.com/contact/",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=entreecap.com",
+    "dna": {
+      "requirements": "Exceptional, visionary founders, disruptive technology/business model, large addressable market, global ambition from day one, early traction or strong MVP with clear user feedback.",
+      "dealStructure": "Standard equity investment (Pre-Seed/Seed), convertible notes sometimes.",
+      "pitchHelper": "Subject: [Pre-Seed/Seed] [Your Company Name] - Disrupting [Industry] with [SaaS/AI/Fintech] - Global Vision\n\nDear Entrée Capital Team,\n\nMy name is [Your Name] and I'm the Co-founder & CEO of [Your Company Name], a [SaaS/AI/Fintech] platform poised to disrupt the [specific industry/market, e.g., \"global logistics market\"] by [briefly state unique value proposition, e.g., \"providing real-time, AI-driven freight optimization\"].\n\nWe're building [describe your product/solution, e.g., \"a multi-tenant SaaS platform that integrates with existing ERPs to offer predictive analytics and automated routing for shippers and carriers\"]. Our early indicators of success include [mention key achievements like impressive user growth, early revenue, successful pilots, strong testimonials, or a unique technical breakthrough].\n\nWe are actively raising a [Pre-Seed/Seed] round of $[Amount] to [state use of funds, e.g., accelerate product development, expand our go-to-market team, and launch in key international markets]. Entrée Capital's track record of backing global category leaders in SaaS, AI, and Fintech deeply resonates with our ambition.\n\nOur investor deck is available at: [Link to Deck]\nAnd our website/product brief: [Link to Website/Product Brief]\n\nWe believe [Your Company Name] has the potential to become a significant player in the [Your Niche] space, and we would be honored to share our vision with you. Are you available for a brief introductory meeting next week?\n\nThank you for your consideration.\n\nBest regards,\n[Your Name]\n[Your Title]\n[Your Phone Number]\n[Your LinkedIn Profile]",
+      "pitchTips": [
+        "Global Ambition & Scale: Clearly communicate your startup's potential for global reach and scale from the outset, aligning with Entrée Capital's investment philosophy.",
+        "Highlight Founder Story: Briefly touch upon your unique insight or experience that led to solving this problem, as they value exceptional founders.",
+        "Data & Vision Balance: Provide tangible traction data (if available) alongside a compelling, ambitious vision for the future of your market."
+      ]
+    }
   }
 ];
 

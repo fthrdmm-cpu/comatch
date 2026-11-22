@@ -4549,6 +4549,111 @@ const BRANDS_DATA = [
         "Propose a Practical Use Case or Project: Instead of a generic ad, suggest a specific project or tutorial idea that showcases 8base's capabilities (e.g., \"building an e-commerce backend in under an hour,\" \"integrating 8base with a specific frontend framework\"). This demonstrates a genuine interest in their technology and provides concrete value, making your email more appealing."
       ]
     }
+  },
+  {
+    "id": "prismic",
+    "name": "Prismic",
+    "type": "brand",
+    "category": "SaaS",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "contact@prismic.io",
+    "contactForm": "https://prismic.io/partners/",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=prismic.io",
+    "dna": {
+      "requirements": "Audience primarily composed of web developers, front-end engineers, JAMstack enthusiasts, or agencies. Content should be high-quality, focused on modern web development practices, headless CMS, React, Vue, Next.js, Nuxt.js, Svelte, Gatsby, etc. Demonstrable engagement within the dev community.",
+      "dealStructure": "Flat fee per sponsorship (podcast segment, newsletter ad, YouTube integration), free Prismic credits for workshops/hackathons, co-marketing opportunities, affiliate revenue share for referred customers.",
+      "pitchHelper": "Subject: [Your Name/Channel] x Prismic: Exploring [Topic Relevant to Prismic - e.g., Headless CMS with Next.js]\nHi Prismic Team,\n\nMy name is [Your Name] and I run [Your Channel/Podcast/Newsletter] ([Link to Channel/Profile]) where I focus on [briefly describe your niche, e.g., modern front-end development, JAMstack architectures, content management solutions]. My audience of [Audience Size - e.g., 25,000 active web developers] consistently engages with content around [mention relevant topics like React, Next.js, headless CMS, rapid development].\n\nI've been following Prismic's work in the headless CMS space and am impressed by [mention a specific Prismic feature or benefit, e.g., its intuitive editor, custom type builder, integration with specific frameworks]. I believe there's a strong alignment between Prismic's mission to empower developers and content creators and the interests of my community.\n\nI'm reaching out to explore potential sponsorship opportunities. I envision creating [mention specific content idea, e.g., a tutorial integrating Prismic with a Next.js project, a deep-dive podcast segment on content modeling, a sponsored newsletter section highlighting Prismic's features]. My goal would be to authentically showcase how Prismic can streamline content management and development workflows for my audience.\n\nWould you be open to a brief chat to discuss how we might collaborate? I can share my media kit with audience demographics and past sponsorship successes.\n\nThank you,\n[Your Name]\n[Your Website/Social Link]",
+      "pitchTips": [
+        "Highlight Technical Relevance: Explicitly mention how your content aligns with Prismic's tech stack (e.g., React, Next.js, GraphQL, JAMstack) and audience (developers, agencies). Generic 'tech audience' won't stand out.",
+        "Propose a Specific Content Idea: Instead of just asking for sponsorship, suggest a concrete content piece (e.g., 'a tutorial on building a blog with Prismic and SvelteKit,' 'a deep-dive into Prismic's preview feature'). This shows you've thought about their product.",
+        "Showcase Engagement, Not Just Numbers: Prismic values active, quality engagement from developers. Mention average view duration, newsletter open rates, or specific community interaction examples relevant to development, rather than just raw subscriber counts."
+      ]
+    }
+  },
+  {
+    "id": "datocms",
+    "name": "DatoCMS",
+    "type": "brand",
+    "category": "SaaS",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "info@datocms.com",
+    "contactForm": "https://www.datocms.com/company/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=datocms.com",
+    "dna": {
+      "requirements": "Audience of developers (especially front-end), designers, content strategists, or agencies interested in headless CMS, modern web development, Jamstack, static site generators, and visual editing experiences. High-quality content with a focus on practical application and technical depth.",
+      "dealStructure": "Flat fee for sponsored content (e.g., dedicated video, podcast segment, newsletter inclusion), free DatoCMS credits for educational purposes or hackathons, co-marketing opportunities.",
+      "pitchHelper": "Subject: Collaboration Idea: DatoCMS & [Your Channel/Podcast] - Focusing on [Specific Integration/Feature]\nDear DatoCMS Team,\n\nMy name is [Your Name] and I manage [Your Platform - e.g., a YouTube channel, a developer newsletter, a podcast] called \"[Your Channel Name]\" ([Link to Your Platform]). My community of [Audience Size, e.g., 30,000 engaged web developers and designers] values practical tutorials, in-depth discussions, and innovative tools for modern web development, with a particular interest in [mention relevant topics like Jamstack, component-based design, headless architecture].\n\nI've been impressed by DatoCMS's approach to headless content management, especially [mention a specific feature or philosophy, e.g., its focus on content governance, visual editing experience, GraphQL API]. I see a significant opportunity to introduce your powerful platform to my audience in an authentic and educational way.\n\nI'm proposing a partnership where I could create [specific content idea, e.g., a video tutorial demonstrating DatoCMS's visual editor with a SvelteKit project, a newsletter series on optimizing content delivery with your CDN, a podcast segment discussing the benefits of a headless approach with DatoCMS]. My aim would be to provide genuine value to my viewers/readers while highlighting how DatoCMS solves real-world challenges.\n\nCould we schedule a brief call to discuss how this collaboration could benefit both our communities? I'm happy to share my media kit with more details on my audience demographics and engagement metrics.\n\nBest regards,\n[Your Name]\n[Your Contact Information]",
+      "pitchTips": [
+        "Emphasize Visual/Content Focus: DatoCMS often highlights its content creation features (visual editor, content governance) alongside developer tools. Tailor your pitch to show understanding of both aspects, appealing to content strategists and designers as well as developers.",
+        "Demonstrate Jamstack/Modern Web Expertise: Clearly articulate your understanding of the Jamstack ecosystem, static site generators, and modern front-end frameworks. DatoCMS integrates deeply with these, so proving your competence here is key.",
+        "Offer a 'How-To' or Problem-Solution Narrative: Instead of just showcasing features, propose content that solves a specific problem using DatoCMS (e.g., 'How to build a blazing fast e-commerce site with DatoCMS and Next.js' or 'Simplifying multi-language content management with DatoCMS')."
+      ]
+    }
+  },
+  {
+    "id": "keycdn",
+    "name": "KeyCDN",
+    "type": "brand",
+    "category": "Hosting",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "marketing@keycdn.com",
+    "contactForm": "https://www.keycdn.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=keycdn.com",
+    "dna": {
+      "requirements": "Audience interested in website performance, web hosting, CDN, SEO, WordPress optimization, e-commerce, and general web development. Content should be practical, focused on improving website speed and reliability.",
+      "dealStructure": "Flat fee for podcast segments, newsletter ads, video sponsorships. Affiliate commission for referred customers. Free CDN credits for personal projects or demonstrations.",
+      "pitchHelper": "Subject: Sponsorship Opportunity: KeyCDN & [Your Platform] - Boosting Web Performance\nHello KeyCDN Marketing Team,\n\nMy name is [Your Name] and I produce content for [Your Platform, e.g., my weekly newsletter \"Web Performance Insights\", the \"Fast Websites Podcast\", my YouTube channel \"DevOps Daily\"] ([Link to Platform]). My audience of [Audience Size, e.g., 40,000 web developers, site owners, and performance engineers] is always looking for ways to optimize website speed, improve user experience, and ensure global content delivery.\n\nI've personally used and recommended KeyCDN for [mention a specific use case or benefit, e.g., its fast delivery, intuitive dashboard, competitive pricing] in the past, and I deeply appreciate its reliability and comprehensive feature set for content delivery.\n\nI believe a partnership with KeyCDN would be a perfect fit for my content, which often covers topics like [mention relevant topics, e.g., reducing TTFB, optimizing images, improving global latency, WordPress performance]. I'm looking to partner with brands that genuinely help my audience.\n\nI would love to discuss potential sponsorship opportunities, such as [specific idea, e.g., a dedicated segment on my podcast discussing CDN benefits, a review video showcasing KeyCDN's features, a sponsored article on optimizing static assets with KeyCDN]. I can provide a media kit with detailed audience demographics and engagement statistics.\n\nWould you be available for a quick call next week to explore this further?\n\nThank you,\n[Your Name]\n[Your Website/Social Link]",
+      "pitchTips": [
+        "Emphasize Performance & Speed: KeyCDN's core value proposition is speed and reliability. Frame your content ideas around these benefits and how KeyCDN achieves them.",
+        "Highlight Practical Application: Your audience likely uses or is considering a CDN for real-world projects. Propose content that offers practical demonstrations, case studies, or 'how-to' guides using KeyCDN.",
+        "Mention SEO & User Experience: Connect CDN usage to broader business benefits like improved SEO rankings (due to speed) and better user experience, which resonates with both developers and website owners."
+      ]
+    }
+  },
+  {
+    "id": "pipedrive",
+    "name": "Pipedrive",
+    "type": "brand",
+    "category": "SaaS",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Mid (50k-100k)",
+    "contactEmail": "partners@pipedrive.com",
+    "contactForm": "https://www.pipedrive.com/en/partners",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=pipedrive.com",
+    "dna": {
+      "requirements": "Audience of small to medium business owners, sales professionals, entrepreneurs, startups, or marketing agencies. Content should focus on sales strategies, CRM, productivity, lead management, business growth, or efficiency.",
+      "dealStructure": "Flat fee for podcast sponsorships, webinar partnerships, newsletter ads, or dedicated content. Affiliate commission for referred sign-ups. Co-marketing opportunities.",
+      "pitchHelper": "Subject: Partnership Proposal: Pipedrive & [Your Business/Channel] - Boosting Sales Efficiency for [Your Audience]\nDear Pipedrive Partnerships Team,\n\nMy name is [Your Name] and I lead [Your Platform - e.g., the \"[Podcast Name]\" podcast, the \"[Newsletter Name]\" for small business owners, a consulting agency focused on sales growth] ([Link to Platform]). My audience of [Audience Size, e.g., 60,000 small business leaders, sales managers, and entrepreneurs] is consistently seeking tools and strategies to streamline their sales processes, manage leads effectively, and ultimately drive revenue growth.\n\nI'm a strong advocate for practical, results-driven solutions, and Pipedrive's intuitive sales CRM and focus on the sales pipeline has always impressed me. I believe there's a compelling synergy between Pipedrive's mission to help businesses sell more and my commitment to providing valuable resources to my audience.\n\nI'm reaching out to explore a potential partnership. I envision collaborating on content that demonstrates how Pipedrive empowers sales teams and entrepreneurs, such as [specific content idea, e.g., a podcast interview discussing CRM best practices with a Pipedrive expert, a sponsored newsletter segment on pipeline management, a tutorial video showcasing Pipedrive's automation features]. My goal would be to authentically highlight how Pipedrive can significantly improve sales efficiency for my community.\n\nCould we schedule a brief discussion to explore how our goals align? I can provide a comprehensive media kit outlining my audience demographics, engagement rates, and previous successful B2B collaborations.\n\nThank you for your time and consideration,\n[Your Name]\n[Your Contact Information]",
+      "pitchTips": [
+        "Target Business/Sales Audience: Clearly articulate that your audience consists of sales professionals, small business owners, or entrepreneurs. Generic 'business' might be too broad; emphasize sales and growth.",
+        "Focus on Solutions, Not Just Features: Instead of listing Pipedrive features, frame your pitch around how Pipedrive *solves* specific sales challenges (e.g., 'lost leads,' 'inefficient follow-up,' 'lack of pipeline visibility') for your audience.",
+        "Highlight ROI for Sales: Pipedrive's value is in increasing sales and efficiency. Connect your proposed content to these measurable outcomes (e.g., 'how Pipedrive can boost conversion rates,' 'save X hours on sales admin')."
+      ]
+    }
+  },
+  {
+    "id": "civo",
+    "name": "Civo",
+    "type": "brand",
+    "category": "Hosting",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "marketing@civo.com",
+    "contactForm": "https://www.civo.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=civo.com",
+    "dna": {
+      "requirements": "Audience primarily composed of developers, DevOps engineers, SREs, cloud architects, and tech enthusiasts interested in Kubernetes, cloud-native computing, open-source technologies, and modern infrastructure. Content should be technical, educational, and hands-on.",
+      "dealStructure": "Flat fee for event sponsorships (hackathons, conferences), podcast segments, YouTube tutorials, or newsletter inclusions. Free Civo cloud credits for demos, workshops, or personal projects. Co-marketing and speaking opportunities.",
+      "pitchHelper": "Subject: Cloud-Native Collaboration: Civo & [Your Platform] - Exploring Kubernetes for [Specific Audience Segment]\nDear Civo Marketing Team,\n\nMy name is [Your Name] and I run [Your Platform - e.g., the \"Kubernetes Unpacked\" podcast, a YouTube channel focused on cloud-native tutorials, a newsletter for DevOps professionals] ([Link to Platform]). My community of [Audience Size, e.g., 35,000 developers and operations engineers] is deeply engaged with topics around Kubernetes, cloud infrastructure, open-source tools, and simplifying complex deployments.\n\nI've been impressed by Civo's commitment to making Kubernetes accessible and performant, particularly [mention a specific Civo benefit or feature, e.g., its focus on simplicity, fast cluster provisioning, or community involvement]. Your platform resonates strongly with my audience who are constantly seeking efficient and developer-friendly cloud-native solutions.\n\nI am reaching out to explore potential sponsorship opportunities. I believe a partnership could be highly beneficial, allowing me to create valuable content such as [specific content idea, e.g., a hands-on tutorial deploying an application on Civo Kubernetes, a podcast discussion on the benefits of lightweight Kubernetes, a sponsored hackathon challenge using Civo]. My goal is to educate and empower my audience with practical knowledge and tools.\n\nWould you be open to a brief chat to discuss how we could collaborate to reach and educate the cloud-native community? I can share my media kit detailing my audience demographics and engagement metrics.\n\nThank you,\n[Your Name]\n[Your Website/Social Link]",
+      "pitchTips": [
+        "Deep Technical Alignment: Civo is *very* cloud-native focused. Your pitch must demonstrate deep understanding and target an audience heavily invested in Kubernetes, Docker, CI/CD, and related infrastructure topics.",
+        "Highlight Simplicity & Performance: Civo prides itself on being a fast, simple Kubernetes. Frame your content ideas around these aspects (e.g., 'Deploying a full app on Civo in under 5 minutes,' 'Performance benchmarks on Civo's K3s').",
+        "Community & Open Source: Civo is active in the open-source community. Mention any involvement you have in open-source projects or developer communities, and suggest content that fosters community engagement."
+      ]
+    }
   }
 ];
 
