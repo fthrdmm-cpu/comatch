@@ -2484,6 +2484,116 @@ const INVESTORS_DATA = [
         "Data & Vision Balance: Provide tangible traction data (if available) alongside a compelling, ambitious vision for the future of your market."
       ]
     }
+  },
+  {
+    "id": "shine-capital",
+    "name": "Shine Capital",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Pre-Seed / Seed",
+    "sectors": "SaaS, Fintech, AI, Deep Tech (B2B focused)",
+    "ticketSize": "€500k - €2M",
+    "contactEmail": "info@shine.capital",
+    "contactForm": null,
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=shine.capital",
+    "dna": {
+      "requirements": "Strong founding team with unique insights, significant market potential, early signs of product-market fit for Seed, innovative B2B solutions in SaaS, Fintech, Creator Economy, or Climate Tech.",
+      "dealStructure": "Standard equity investment, minority stake, typically leading or co-leading early rounds.",
+      "pitchHelper": "Subject: {Company Name} - Revolutionizing {Your Sector} with {Key Innovation} | Seed Investment Consideration\n\nDear Shine Capital Team,\n\nI'm writing to you today as the founder of {Company Name} ({Website URL}), a {brief description of your company, e.g., B2B SaaS platform} leveraging {AI/deep tech/fintech innovation} to {solve a specific problem for a specific customer} in the {target market}.\n\nWe were particularly impressed by your investment in {mention a relevant portfolio company, e.g., Spendesk or a similar B2B SaaS firm}, which resonates with our vision for {briefly state your vision, e.g., empowering businesses with smarter financial tools}. Our solution offers {unique selling proposition/key feature} resulting in {quantifiable benefit, e.g., 30% efficiency gain for users}.\n\nCurrently, we have {mention key traction, e.g., X active users, Y MRR, Z partnerships, MVP ready}. Our ambition is to {state your big vision/market potential}.\n\nWe are currently raising a {Pre-Seed/Seed} round of {amount} to {use of funds, e.g., scale our product development and expand our sales team}. We believe our {team's expertise/unique insights} combined with Shine Capital's deep experience in {B2B SaaS/Fintech} would be invaluable.\n\nWould you be open to a brief call next week to discuss how {Company Name} is poised to become a leader in the {your market} space? You can find more details in our deck here: {Link to Deck}\n\nThank you for your time and consideration.\n\nBest regards,\n{Your Name}\n{Your Title}\n{Your Phone Number}",
+      "pitchTips": [
+        "Craft a hyper-personalized subject line, including the VC's name or a specific partner's name if you have one, and your core value proposition to avoid spam filters and grab attention.",
+        "Leverage a warm introduction through a mutual connection on LinkedIn or their portfolio founders if possible. If not, explicitly reference specific portfolio companies or partners in your email to show you've done your homework.",
+        "Keep the email concise, focusing on your team's unique insights and a clear, quantifiable problem-solution fit within B2B SaaS or Fintech, as these are key areas for Shine Capital."
+      ]
+    }
+  },
+  {
+    "id": "blueyard-capital",
+    "name": "BlueYard Capital",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Pre-Seed / Seed",
+    "sectors": "Deep Tech, AI, Open Source, Decentralization, Developer Tools",
+    "ticketSize": "€500k - €5M",
+    "contactEmail": "contact@blueyard.com",
+    "contactForm": "https://blueyard.com/pitch-us",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=blueyard.com",
+    "dna": {
+      "requirements": "Founders with deep technical insights building fundamental technology, challenging existing paradigms, ambitious visions, often pre-product or very early stage, focused on truly innovative deep tech or open-source solutions.",
+      "dealStructure": "Standard equity investment, often leading rounds, significant minority stake.",
+      "pitchHelper": "Subject: Deep Tech Innovation: {Company Name} - Building {Your Core Technology} for {Target Impact} | Seed Investment\n\nDear BlueYard Capital Team,\n\nI'm reaching out as the founder of {Company Name} ({Website URL}), a {deep tech/AI/developer tool} company that is {briefly describe what you're building, e.g., developing a novel AI architecture, building an open-source framework} to {address a fundamental problem or create a new paradigm} in {your specific domain}.\n\nWe admire BlueYard's commitment to supporting founders who challenge established norms and build foundational technologies, particularly your investments in {mention a relevant portfolio company, e.g., Infura, Pitch, or a similar deep tech/open-source firm}. Our technology, {mention specific innovation/tech stack}, aims to {describe its unique capability/advantage}, paving the way for {significant future impact}.\n\nOur team comprises {highlight key technical expertise/background, e.g., PhDs from leading institutions, ex-FAANG engineers} and we have {mention key progress, e.g., developed a robust MVP, achieved specific technical milestones, secured early partnerships}.\n\nWe are currently raising a {Pre-Seed/Seed} round of {amount} to {use of funds, e.g., expand our research team and accelerate product development}. We believe our {technical vision/ambition} aligns perfectly with BlueYard's thesis around deep tech and future-shaping companies.\n\nWould you be available for a brief discussion to explore how {Company Name} is redefining {your industry/technological frontier}? Our technical overview is attached/linked here: {Link to Deck/Technical Whitepaper}\n\nThank you for your consideration.\n\nSincerely,\n{Your Name}\n{Your Title}\n{Your Phone Number}",
+      "pitchTips": [
+        "Ensure your subject line immediately conveys deep technical innovation and the stage. Avoid buzzwords and focus on the fundamental technology you are building.",
+        "Demonstrate a deep understanding of BlueYard's thesis by referencing specific partners or portfolio companies and explaining how your foundational technology fits their focus on open source, decentralization, or new computing paradigms.",
+        "Provide a concise, highly technical overview of your solution in the initial email, emphasizing your unique IP or scientific breakthrough, rather than just market opportunity. A link to a technical whitepaper or demo is highly effective."
+      ]
+    }
+  },
+  {
+    "id": "alven",
+    "name": "Alven",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Seed",
+    "sectors": "B2B SaaS, Fintech, AI, Deep Tech, Marketplaces",
+    "ticketSize": "€500k - €5M",
+    "contactEmail": "contact@alven.com",
+    "contactForm": null,
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=alven.com",
+    "dna": {
+      "requirements": "Ambitious founders with strong product vision, scalable business model, initial traction or clear market validation for Seed stage, focus on European market leaders.",
+      "dealStructure": "Standard equity investment, minority stake, typically participating in or leading Seed rounds.",
+      "pitchHelper": "Subject: {Company Name} - Scaling {SaaS/Fintech Solution} for {Target Market} | Seed Round\n\nDear Alven Team,\n\nI'm writing to you as the founder of {Company Name} ({Website URL}), a {B2B SaaS/Fintech} company that {briefly describe what you do, e.g., streamlines operations, enhances financial decision-making} for {target audience} by leveraging {AI/data analytics/unique tech}.\n\nWe've been following Alven's impactful investments in early-stage European tech, particularly your support for {mention a relevant portfolio company, e.g., Algolia, Qonto, or a similar B2B SaaS/Fintech firm}, which aligns with our mission to {state your mission, e.g., revolutionize how X does Y}. Our platform delivers {key benefit/feature} that results in {quantifiable improvement, e.g., 25% cost reduction, 2x faster processes}.\n\nWe currently have {mention key traction metrics, e.g., €X MRR, Y paying customers, Z user growth} and are seeing strong market validation. Our {talented team/unique go-to-market strategy} positions us for rapid growth in the {target market}.\n\nWe are raising a {Seed} round of {amount} to {use of funds, e.g., expand our engineering team and accelerate international expansion}. We believe Alven's expertise in scaling European tech champions would be a perfect fit for our journey.\n\nWould you be open to a quick call to learn more about our vision for {Company Name} and its potential? Here is our deck: {Link to Deck}\n\nThank you for your time and consideration.\n\nSincerely,\n{Your Name}\n{Your Title}\n{Your Phone Number}",
+      "pitchTips": [
+        "Make your subject line impactful and specific to your industry (SaaS, Fintech, AI) and stage, clearly stating your company name and key offering to bypass generic filters.",
+        "Personalize your outreach by mentioning specific Alven partners or relevant portfolio companies that align with your sector or business model. Show you've researched their investment thesis.",
+        "Clearly articulate your market opportunity, current traction (even early indicators for Seed), and your team's strengths in a concise manner. Focus on the European market if that's your primary target."
+      ]
+    }
+  },
+  {
+    "id": "cathay-innovation",
+    "name": "Cathay Innovation",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Seed",
+    "sectors": "Deep Tech, AI, Fintech, SaaS, Healthcare, Mobility",
+    "ticketSize": "€500k - €5M",
+    "contactEmail": "contact@cathay.com",
+    "contactForm": null,
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=cathayinnovation.com",
+    "dna": {
+      "requirements": "Globally ambitious teams, disruptive technology or business models, strong founding team, clear path to market leadership, alignment with their cross-border investment platform.",
+      "dealStructure": "Standard equity investment, minority stake, often leveraging their global network for portfolio companies.",
+      "pitchHelper": "Subject: Global Ambition: {Company Name} - {Your Innovation} for {Target Global Market} | Seed Round\n\nDear Cathay Innovation Team,\n\nI'm {Your Name}, founder of {Company Name} ({Website URL}), a {brief description of your company, e.g., Deep Tech AI platform, Global Fintech solution} that is {solving a problem/creating an opportunity} across {target geographies/industries}.\n\nWe are particularly drawn to Cathay Innovation's unique cross-border platform and your investments in globally ambitious companies like {mention a relevant portfolio company, e.g., Chime, Pinduoduo, or a deep tech firm}. Our {core technology/SaaS platform/Fintech product} offers {unique value proposition}, enabling {specific global impact/market disruption}.\n\nOur initial traction includes {mention key metrics, e.g., pilots in multiple countries, early revenue from diverse markets, strategic partnerships}. We have built a {diverse/experienced} team with global aspirations.\n\nWe are seeking a {Seed} investment of {amount} to {use of funds, e.g., accelerate our international market entry and expand our technical team}. We believe our global vision and innovative technology are a strong match for Cathay's investment philosophy and network.\n\nWould you be open to a brief meeting to discuss how {Company Name} is poised to become a significant player in the {global market}?\n\nOur full deck is available here: {Link to Deck}\n\nThank you for your time.\n\nBest regards,\n{Your Name}\n{Your Title}\n{Your Phone Number}",
+      "pitchTips": [
+        "Use a subject line that immediately highlights your global ambition and innovative aspect, as Cathay Innovation has a strong cross-border focus. Avoid generic greetings.",
+        "Explicitly reference Cathay's global platform and network, and demonstrate how your company's vision and market strategy align with their cross-border investment thesis. Mention specific relevant portfolio companies.",
+        "Focus on the scalability and global potential of your technology or business model. Clearly articulate how your solution addresses a problem that transcends national borders, even at the Seed stage."
+      ]
+    }
+  },
+  {
+    "id": "seventure-partners",
+    "name": "Seventure Partners",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Pre-Seed / Seed",
+    "sectors": "Digital Technologies (SaaS, AI, Fintech, Deep Tech), Life Sciences",
+    "ticketSize": "€500k - €3M",
+    "contactEmail": "contact@seventure.fr",
+    "contactForm": null,
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=seventure.fr",
+    "dna": {
+      "requirements": "Strong founding team, disruptive technology in digital or life sciences, clear market opportunity, scalability, compelling vision and initial validation for Seed stage.",
+      "dealStructure": "Standard equity investment, minority stake, initial investment often at Seed or Series A.",
+      "pitchHelper": "Subject: Disrupting {Your Industry} with {Company Name}'s {SaaS/AI/Fintech} Solution | Seed Investment\n\nDear Seventure Partners Team,\n\nI'm writing as the founder of {Company Name} ({Website URL}), a {digital tech company, e.g., B2B SaaS platform, AI-driven analytics tool, innovative Fintech solution} focused on {solving a critical problem/creating new value} for {target customers} in the {industry name} sector.\n\nWe appreciate Seventure's extensive experience in digital technologies and early-stage investments, exemplified by your support for companies like {mention a relevant portfolio company from their digital fund, e.g., Talentsoft, AB Tasty}. Our {proprietary technology/unique product} enables {key benefit for customers}, leading to {quantifiable impact, e.g., significant cost savings, improved decision-making}.\n\nWe have achieved {mention key milestones, e.g., successful MVP launch, X initial users/customers, strategic partnerships} and are seeing strong validation for our {product/service}. Our team possesses {relevant expertise, e.g., deep industry knowledge, strong technical background}.\n\nWe are currently raising a {Pre-Seed/Seed} round of {amount} to {use of funds, e.g., enhance our product features and expand our market reach}. We are confident that Seventure's strategic guidance and network would be instrumental in our growth.\n\nWould you be open to a brief introductory call to discuss our vision and how {Company Name} is positioned for significant growth in the {your market}?\n\nOur detailed presentation is here: {Link to Deck}\n\nThank you for your time and consideration.\n\nSincerely,\n{Your Name}\n{Your Title}\n{Your Phone Number}",
+      "pitchTips": [
+        "Craft a clear and direct subject line highlighting your disruptive digital technology and the investment stage. Avoid vague statements and get straight to your core offering.",
+        "Demonstrate specific knowledge of Seventure's Digital Technologies fund by referencing relevant portfolio companies and clearly articulating how your solution fits within their investment focus (SaaS, AI, Fintech, Deep Tech).",
+        "Focus on the innovative nature of your technology and its tangible market impact. Even at Pre-Seed/Seed, articulate a clear problem-solution fit and the potential for a scalable business within the digital sector."
+      ]
+    }
   }
 ];
 

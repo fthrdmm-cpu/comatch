@@ -4654,6 +4654,111 @@ const BRANDS_DATA = [
         "Community & Open Source: Civo is active in the open-source community. Mention any involvement you have in open-source projects or developer communities, and suggest content that fosters community engagement."
       ]
     }
+  },
+  {
+    "id": "cloudsmith",
+    "name": "Cloudsmith",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Mid (50k-100k)",
+    "contactEmail": "marketing@cloudsmith.com",
+    "contactForm": "https://cloudsmith.com/contact/",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=cloudsmith.com",
+    "dna": {
+      "requirements": "Focus on developer audience (DevOps, SRE, software engineers, security professionals). Content should be technically relevant, professionally presented, and demonstrate strong audience engagement in software supply chain, artifact management, or security.",
+      "dealStructure": "Flat fee for sponsored segments on podcasts, dedicated newsletter mentions, event sponsorships (conferences, hackathons), or co-authored technical content.",
+      "pitchHelper": "Subject: Partnership Opportunity: Elevating Developer Workflows with Cloudsmith\n\nHi [Contact Name/Team],\n\nMy name is [Your Name] and I run [Your Podcast/Newsletter/Channel], focused on [Your Niche - e.g., DevOps, software supply chain, developer productivity]. My audience of [Number] highly engaged [developers/engineers] are constantly seeking tools that streamline their workflows and enhance security.\n\nI've been following Cloudsmith's mission to simplify artifact management and secure software delivery, and I believe your platform would resonate strongly with my community. I envision [mention specific idea: e.g., a sponsored segment on my podcast discussing secure dependency management, a dedicated newsletter feature on your new features, a talk at an upcoming hackathon].\n\nWould you be open to a brief chat to explore how a partnership could provide valuable exposure to a relevant and growing developer audience? I've attached a media kit for your review.\n\nBest regards,\n[Your Name]\n[Your Website/Link]",
+      "pitchTips": [
+        "Reference a specific piece of Cloudsmith content or announcement (e.g., a blog post about a new feature, a recent funding round) to show genuine interest and research.",
+        "Clearly articulate the niche alignment: e.g., 'My audience consists of DevOps engineers deeply interested in software supply chain security and efficient artifact management.'",
+        "Suggest a specific content idea that directly addresses a pain point Cloudsmith solves for developers (e.g., 'how Cloudsmith simplifies handling npm/Maven/Docker registries across different environments')."
+      ]
+    }
+  },
+  {
+    "id": "grafbase",
+    "name": "Grafbase",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "partnerships@grafbase.com",
+    "contactForm": "https://grafbase.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=grafbase.com",
+    "dna": {
+      "requirements": "Strong focus on GraphQL, serverless, edge computing, and developer experience. Engaged developer community. Projects demonstrating modern web development and innovative use of API backends.",
+      "dealStructure": "Flat fee for sponsored content (blog posts, videos, podcasts), API credits for hackathons, prizes for coding challenges, or co-marketing campaigns.",
+      "pitchHelper": "Subject: Partnering to Showcase GraphQL at the Edge with Grafbase\n\nHi [Contact Name/Team],\n\nI'm [Your Name], a [developer/content creator] running [Your Blog/Channel/Newsletter], where I explore [Your Niche - e.g., serverless architectures, modern full-stack development, GraphQL APIs]. My audience of [Number] developers is constantly looking for innovative tools that improve developer productivity and performance.\n\nI've been impressed by Grafbase's approach to simplifying backend development with GraphQL at the edge, and I see a fantastic synergy with the topics my community is passionate about. I'd love to discuss potential collaboration, such as [mention specific idea: e.g., a tutorial series showcasing Grafbase's data sources, a deep-dive video on your new features, sponsoring a segment on my podcast discussing edge databases].\n\nWould you be open to a brief conversation about how we could work together to reach more developers interested in cutting-edge backend solutions?\n\nSincerely,\n[Your Name]\n[Your Website/Link]",
+      "pitchTips": [
+        "Highlight any previous experience with GraphQL or serverless technologies in your portfolio or past projects.",
+        "Propose a content idea that involves building a small, practical project using Grafbase, clearly demonstrating its utility and developer benefits.",
+        "Mention a specific Grafbase feature (e.g., custom resolvers, serverless functions, database integrations) that you find particularly compelling to show you've done your research."
+      ]
+    }
+  },
+  {
+    "id": "browserstack",
+    "name": "BrowserStack",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Mid (50k-100k)",
+    "contactEmail": "info@browserstack.com",
+    "contactForm": "https://www.browserstack.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=browserstack.com",
+    "dna": {
+      "requirements": "Audience of web developers, QA engineers, and product managers. Content should focus on software quality, testing methodologies, CI/CD, and ensuring cross-browser/device compatibility. Professional content delivery expected.",
+      "dealStructure": "Flat fee for event sponsorships (conferences, webinars), podcast advertisements, co-hosted webinars, or sponsored technical articles/videos.",
+      "pitchHelper": "Subject: Exploring Partnership: Enhancing Web Testing Discussions with BrowserStack\n\nHi [Contact Name/Team],\n\nMy name is [Your Name], and I manage [Your Platform/Event], which reaches [Number] [developers/QA professionals/tech enthusiasts] focused on [Your Niche - e.g., web development best practices, software quality assurance, frontend engineering]. My community values tools that enable robust and efficient testing.\n\nBrowserStack's reputation for comprehensive cross-browser and app testing is well-known in the industry, and I believe a partnership could be incredibly valuable to both our audiences. I'm keen to discuss collaboration opportunities such as [mention specific idea: e.g., sponsoring a segment on my podcast about modern QA challenges, a dedicated webinar on ensuring cross-browser compatibility, a workshop at an upcoming developer conference].\n\nWould you be open to a quick call to explore how we can connect BrowserStack with a highly relevant audience actively looking to improve their testing workflows? I can provide a media kit with audience demographics and past successful collaborations.\n\nBest regards,\n[Your Name]\n[Your Website/Link]",
+      "pitchTips": [
+        "Emphasize the shared goal of improving web quality and developer efficiency, directly linking your content to BrowserStack's mission.",
+        "Mention specific BrowserStack products or features (e.g., Live, Automate, App Live, Percy) that you could highlight in your content, showing product familiarity.",
+        "Clearly state your audience's relevance to BrowserStack's user base (e.g., 'My community comprises frontend developers who frequently encounter browser compatibility issues and seek reliable testing solutions')."
+      ]
+    }
+  },
+  {
+    "id": "upstash",
+    "name": "Upstash",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "info@upstash.com",
+    "contactForm": "https://upstash.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=upstash.com",
+    "dna": {
+      "requirements": "Focus on modern web development, serverless architectures, edge computing, backend development with Redis/Kafka, and developer productivity. Engaged developer audience interested in real-time data and scalable solutions.",
+      "dealStructure": "Flat fee for sponsored content (blog posts, videos, tutorials), free credits for hackathon participants, prizes for coding challenges, or co-marketing efforts.",
+      "pitchHelper": "Subject: Collaboration Idea: Showcasing Serverless Data with Upstash\n\nHi [Contact Name/Team],\n\nI'm [Your Name], a [developer/educator] behind [Your Project/Channel/Newsletter], where I share insights and tutorials on [Your Niche - e.g., building scalable serverless applications, real-time data solutions, Redis best practices]. My audience of [Number] developers is always seeking powerful, easy-to-use data solutions.\n\nI've been truly impressed by Upstash's offerings for serverless Redis and Kafka, which perfectly align with the content my community loves. I believe a partnership would be mutually beneficial. I'd love to discuss ideas such as [mention specific idea: e.g., creating a tutorial series on integrating Upstash into a Next.js application, a sponsored article on serverless caching patterns, sponsoring my upcoming hackathon for students].\n\nWould you be open to a brief chat to explore how we can bring Upstash's innovative data solutions to a highly engaged developer audience? I can share my audience demographics and engagement metrics.\n\nBest regards,\n[Your Name]\n[Your Website/Link]",
+      "pitchTips": [
+        "Highlight any personal experience using Upstash or similar serverless data solutions in your projects, demonstrating authentic engagement.",
+        "Propose a content idea that directly solves a common developer problem (e.g., 'how to build a real-time leaderboard with Upstash Redis' or 'implementing a durable serverless queue with Upstash Kafka').",
+        "Reference their community involvement (e.g., 'I saw your recent sponsorship of [Event Name] and was impressed by your commitment to the developer ecosystem') to show you're an active observer."
+      ]
+    }
+  },
+  {
+    "id": "stackbit",
+    "name": "Stackbit",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "info@stackbit.com",
+    "contactForm": "https://www.stackbit.com/contact/",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=stackbit.com",
+    "dna": {
+      "requirements": "Audience interested in headless CMS, Jamstack, modern web development, developer experience, and the React/Next.js ecosystem. High-quality content that focuses on productivity and streamlined workflows.",
+      "dealStructure": "Flat fee for sponsored tutorials, blog posts, video reviews, or co-marketing campaigns with other tools in their headless ecosystem.",
+      "pitchHelper": "Subject: Partnership Opportunity: Showcasing Modern Web Development with Stackbit\n\nHi [Contact Name/Team],\n\nMy name is [Your Name] and I manage [Your Blog/Channel/Newsletter], focused on [Your Niche - e.g., Jamstack development, headless architectures, developer productivity with modern tools]. My audience of [Number] developers is always seeking efficient ways to build and launch websites.\n\nI've been following Stackbit's innovative approach to combining headless CMS with visual editing, and I believe your platform would be highly relevant to my community. I'm excited by the prospect of collaborating on content that demonstrates [mention specific idea: e.g., how to quickly build a marketing site with Stackbit and [CMS name], a video tutorial on customizing Stackbit themes, a deep-dive into your visual editing experience].\n\nWould you be open to a quick discussion about how we could work together to educate and empower more developers with Stackbit? I can provide my media kit and audience insights.\n\nBest regards,\n[Your Name]\n[Your Website/Link]",
+      "pitchTips": [
+        "Mention specific features like their 'Visual Editor' or seamless integration with popular headless CMSs (e.g., Contentful, Sanity, DatoCMS) to show you understand their product deeply.",
+        "Propose content that highlights 'developer experience' and 'productivity' when building with Stackbit, as these are key selling points that resonate with their target audience.",
+        "Frame your content idea as a solution for developers who might be struggling with the complexity of setting up a headless stack, positioning Stackbit as the simplifying answer."
+      ]
+    }
   }
 ];
 
