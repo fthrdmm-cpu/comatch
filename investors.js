@@ -2594,6 +2594,116 @@ const INVESTORS_DATA = [
         "Focus on the innovative nature of your technology and its tangible market impact. Even at Pre-Seed/Seed, articulate a clear problem-solution fit and the potential for a scalable business within the digital sector."
       ]
     }
+  },
+  {
+    "id": "true-ventures",
+    "name": "True Ventures",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Pre-Seed / Seed",
+    "sectors": "SaaS, AI, Fintech, Deep Tech",
+    "ticketSize": "$500,000 - $3,000,000",
+    "contactEmail": "feedback@trueventures.com",
+    "contactForm": "https://trueventures.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=trueventures.com",
+    "dna": {
+      "requirements": "Visionary founders, early product-market fit or strong prototype, massive market potential, focus on software and emerging tech.",
+      "dealStructure": "Priced equity rounds or convertible notes standard for Silicon Valley venture capital, typically taking a minority active stake.",
+      "pitchHelper": "Hi [Founder Name], True Ventures invests in bold creators building category-defining technology. We've built [Product] at the intersection of AI and SaaS, achieving [Key Metric, e.g., $20k MRR / 30% MoM growth] with zero heavy marketing. Would love your feedback on our architecture and go-to-market plan.",
+      "pitchTips": [
+        "Keep the initial outreach under 150 words to respect their evaluation time and avoid spam triggers.",
+        "Reference a recent portfolio company or blog post written by a True Ventures partner to demonstrate genuine thesis alignment.",
+        "Include a direct DocSend link without tracking redirects that might trip automated link-scanners."
+      ]
+    }
+  },
+  {
+    "id": "underscore-vc",
+    "name": "Underscore VC",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Seed",
+    "sectors": "SaaS, AI, B2B Software",
+    "ticketSize": "$1,000,000 - $3,000,000",
+    "contactEmail": "hello@underscore.vc",
+    "contactForm": "https://www.underscore.vc/connect",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=underscore.vc",
+    "dna": {
+      "requirements": "Community-backed founders, B2B software focus, clear enterprise value proposition, scalable recurring revenue models.",
+      "dealStructure": "Standard priced equity financing with board seat participation for lead investments.",
+      "pitchHelper": "Hi [Name], Underscore VC's Core community model caught our attention. We are building [Company], a B2B SaaS platform leveraging AI to automate [Pain Point]. We have secured [X] pilot customers and are raising our seed round. Are you available for a brief intro call next week?",
+      "pitchTips": [
+        "Mention mutual connections within the Underscore Core community if applicable to pass initial filter layers.",
+        "Ensure the subject line states your exact traction milestone (e.g., 'Seed Round: B2B SaaS with $50k ARR').",
+        "Avoid using generic marketing buzzwords like 'synergy' or 'disruptive'; focus strictly on product metrics."
+      ]
+    }
+  },
+  {
+    "id": "bain-capital-ventures",
+    "name": "Bain Capital Ventures",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Seed / Series A",
+    "sectors": "Fintech, SaaS, AI, Infrastructure",
+    "ticketSize": "$1,000,000 - $5,000,000",
+    "contactEmail": "info@baincapitalventures.com",
+    "contactForm": "https://www.baincapitalventures.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=baincapitalventures.com",
+    "dna": {
+      "requirements": "High-growth enterprise software, deep technical moats, large addressable market, exceptional founding team.",
+      "dealStructure": "Preferred stock financing with standard investor protective provisions and governance rights.",
+      "pitchHelper": "Hi [Name], BCV has an incredible track record scaling enterprise fintech and SaaS leaders. At [Company], we are building the foundational infrastructure for [Industry], currently processing [Metric] with enterprise design partners. Would love to share our deck.",
+      "pitchTips": [
+        "Directly address why Bain Capital Ventures is the ideal partner based on their specific investment thesis.",
+        "Keep attachments small (<2MB) or use a secure link to prevent triggering enterprise email security gateways.",
+        "Highlight enterprise validation or strong Letter of Intents (LoIs) early in the email body."
+      ]
+    }
+  },
+  {
+    "id": "benchmark",
+    "name": "Benchmark",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Seed / Series A",
+    "sectors": "AI, SaaS, Infrastructure, Fintech",
+    "ticketSize": "$2,000,000 - $10,000,000",
+    "contactEmail": "contact@benchmark.com",
+    "contactForm": "https://www.benchmark.com",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=benchmark.com",
+    "dna": {
+      "requirements": "Extraordinary product focus, massive market disruption potential, highly technical founding teams with intense execution speed.",
+      "dealStructure": "Equal partnership equity financing with active, hands-on board involvement and equal partnership stakes.",
+      "pitchHelper": "Hi [Partner Name], Benchmark's history of backing product-first companies like [Portfolio Example] resonates deeply with us. We are [Company], solving [Problem] using proprietary AI models. We're keeping our round tight and moving fast.",
+      "pitchTips": [
+        "Benchmark partners review outbound emails directly; write with extreme conciseness and zero fluff.",
+        "Lead with your unfair advantage or proprietary technology within the very first sentence.",
+        "Never use mass-mailing tools; ensure the email reads as an authentic, 1-to-1 founder outreach."
+      ]
+    }
+  },
+  {
+    "id": "bessemer-venture-partners",
+    "name": "Bessemer Venture Partners",
+    "type": "investor",
+    "investorType": "Venture Capital",
+    "targetStage": "Seed to Growth",
+    "sectors": "SaaS, Cloud, AI, Fintech, Deep Tech",
+    "ticketSize": "$1,000,000 - $5,000,000",
+    "contactEmail": "info@bvp.com",
+    "contactForm": "https://www.bvp.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=bvp.com",
+    "dna": {
+      "requirements": "Global scalability, clear path to category leadership, robust unit economics, innovative cloud or AI applications.",
+      "dealStructure": "Venture growth equity investments, priced rounds, flexible instruments for early-stage entries.",
+      "pitchHelper": "Hi [Name], Following Bessemer's insights on the cloud and AI landscape, we've built [Company], a SaaS platform helping enterprises automate [Workflow]. We've grown to [ARR/Growth Metric] with strong net retention. We'd love your perspective.",
+      "pitchTips": [
+        "Reference Bessemer's published roadmaps or cloud indexes (e.g., State of the Cloud) to prove thesis alignment.",
+        "Ensure your domain has valid SPF, DKIM, and DMARC records to bypass BVP's rigorous corporate spam filters.",
+        "Include a concise 3-bullet traction summary highlighting growth, retention, and team background."
+      ]
+    }
   }
 ];
 

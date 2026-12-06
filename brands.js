@@ -4759,6 +4759,111 @@ const BRANDS_DATA = [
         "Frame your content idea as a solution for developers who might be struggling with the complexity of setting up a headless stack, positioning Stackbit as the simplifying answer."
       ]
     }
+  },
+  {
+    "id": "tines",
+    "name": "Tines",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "hello@tines.com",
+    "contactForm": "https://www.tines.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=tines.com",
+    "dna": {
+      "requirements": "Focus on security automation, DevOps, and workflow automation audiences; high engagement from software engineers and SecOps professionals.",
+      "dealStructure": "Sponsored segments in newsletters or tech-focused YouTube channels with a flat fee per integration.",
+      "pitchHelper": "Hi [Name], love how Tines simplifies complex workflows. I run [Channel/Newsletter] focusing on developer efficiency with an audience of [X] software engineers. I'd love to discuss a sponsored workflow demo.",
+      "pitchTips": [
+        "Include specific metric highlights from your latest tech-focused content.",
+        "Reference a real workflow automation use case that appeals to security or engineering leads.",
+        "Avoid generic outreach templates and mention Tines' specific no-code/low-code builder."
+      ]
+    }
+  },
+  {
+    "id": "hightouch",
+    "name": "Hightouch",
+    "type": "brand",
+    "category": "SaaS",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "contact@hightouch.com",
+    "contactForm": "https://hightouch.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=hightouch.com",
+    "dna": {
+      "requirements": "Audience interested in data warehousing, reverse ETL, and marketing-data synchronization.",
+      "dealStructure": "Flat-fee sponsorships for technical newsletters, data engineering podcasts, and YouTube tech channels.",
+      "pitchHelper": "Hi [Name], I create content around modern data stack architectures reaching data engineers and analysts. Hightouch's reverse ETL capabilities are a natural fit for my audience. Let's explore a sponsorship.",
+      "pitchTips": [
+        "Target data engineers and analytics managers specifically in your pitch framing.",
+        "Highlight your audience's decision-making power in software and data tool stacks.",
+        "Keep the subject line concise and strictly professional to bypass automated filters."
+      ]
+    }
+  },
+  {
+    "id": "dbt-labs",
+    "name": "dbt Labs",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "support@getdbt.com",
+    "contactForm": "https://www.getdbt.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=getdbt.com",
+    "dna": {
+      "requirements": "Strong alignment with data modeling, analytics engineering, and SQL-heavy workflows.",
+      "dealStructure": "Sponsorships for developer podcasts, data engineering newsletters, and community hackathons.",
+      "pitchHelper": "Hi [Name], my community of analytics engineers and data practitioners is deeply integrated into the dbt ecosystem. I'd love to collaborate on a sponsored deep-dive.",
+      "pitchTips": [
+        "Mention your direct involvement or usage of the dbt tool to establish immediate credibility.",
+        "Provide clear demographic breakdowns of data professionals in your audience.",
+        "Send emails during off-peak hours (e.g., early Tuesday morning) to improve open rates."
+      ]
+    }
+  },
+  {
+    "id": "temporal",
+    "name": "Temporal",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "support@temporal.io",
+    "contactForm": "https://temporal.io/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=temporal.io",
+    "dna": {
+      "requirements": "Engineers building distributed systems, microservices, and reliable asynchronous applications.",
+      "dealStructure": "Flat rate sponsorships for backend engineering newsletters, deep technical blogs, and developer conferences.",
+      "pitchHelper": "Hi [Name], my audience comprises backend engineers building complex distributed systems. Temporal solves the exact state management problems they face daily. Let's partner up.",
+      "pitchTips": [
+        "Focus on technical depth rather than high-level marketing metrics.",
+        "Reference architectural reliability and fault tolerance in your pitch hook.",
+        "Keep links to a minimum in the initial email to avoid spam triggers."
+      ]
+    }
+  },
+  {
+    "id": "superblocks",
+    "name": "Superblocks",
+    "type": "brand",
+    "category": "Developer Tools",
+    "sponsorType": "Flat Fee",
+    "creatorSize": "Micro (10k-50k)",
+    "contactEmail": "hello@superblocks.com",
+    "contactForm": "https://www.superblocks.com/contact",
+    "logo": "https://www.google.com/s2/favicons?sz=128&domain=superblocks.com",
+    "dna": {
+      "requirements": "Full-stack developers, internal tool builders, and engineering leaders looking for rapid application development.",
+      "dealStructure": "Flat-fee sponsorships for developer-focused YouTube channels, newsletters, and hackathons.",
+      "pitchHelper": "Hi [Name], I create technical content for full-stack developers who frequently build internal admin panels and tools. Superblocks would resonate strongly with them. Let's discuss a partnership.",
+      "pitchTips": [
+        "Highlight speed-to-market and full-stack flexibility in your message.",
+        "Attach a clean media kit PDF without excessive graphics to ensure deliverability.",
+        "Follow up once after 4 business days if you don't receive a response."
+      ]
+    }
   }
 ];
 
